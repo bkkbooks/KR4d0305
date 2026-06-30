@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR4d0305/krp/v1/juan/106
+seq: 106
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+  markers:
+  - {type: page-break, offset: 0, content: '', id: KR4d0305_SBCK_106-1a}
+metadata:
+  title: 鶴山先生大全文集
+  edition:
+    short: krp
+  base_edition: SBCK
+  date: '2015-09-11 14:15:54.286686'
+  source:
+    repository: kanripo
+    path: KR4d0305/KR4d0305_106.txt
+hash: sha256:c321d1fabd69d3f946e6e7214379226ca6e24924b0ff695c55d76f8b7468ac44
