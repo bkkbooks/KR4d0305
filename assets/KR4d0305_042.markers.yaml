@@ -26,6 +26,7 @@ markers:
   - {type: variant, offset: 10, length: 1, content: 葛, SBCK: 􅁑}
   - {type: substitution, offset: 14, original: 灵, replacement: 靈, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-16599}}
   - {type: punctuation, offset: 17, content: (, id: KR4d0305_krp_042-bkkpn1}
+  - {type: voice, offset: 17, length: 4, name: note, id: n1}
   - {type: punctuation, offset: 19, content: /, id: KR4d0305_krp_042-bkkpn2}
   - {type: punctuation, offset: 21, content: ), id: KR4d0305_krp_042-bkkpn3}
   - {type: 'kr:newline', offset: 21, content: '
@@ -2982,6 +2983,7 @@ markers:
   - {type: punctuation, offset: 8423, content: (, id: KR4d0305_krp_042-bkkpn4}
   - {type: 'kr:non-cjk', offset: 8423, content: ㄇ@, id: KR4d0305_krp_042-bkkkrnonc4}
   - {type: punctuation, offset: 8423, content: (, id: KR4d0305_krp_042-bkkpn5}
+  - {type: voice, offset: 8423, length: 2, name: note, id: n2}
   - {type: punctuation, offset: 8424, content: /, id: KR4d0305_krp_042-bkkpn6}
   - {type: punctuation, offset: 8425, content: ), id: KR4d0305_krp_042-bkkpn7}
   - {type: punctuation, offset: 8425, content: ), id: KR4d0305_krp_042-bkkpn8}
@@ -3643,4 +3645,4 @@ markers:
 
       ', id: KR4d0305_krp_042-bkkkrnewl698}
   back: []
-hash: sha256:48151498acc9e0d5e2fd6ebc0172d2957c480415709a0e4b68af60a00eccfb0e
+hash: sha256:44eaf8386cb231fa9f22fa4e2d6b63d18289fd91bc547ff7e1badd0c9ac3e790
